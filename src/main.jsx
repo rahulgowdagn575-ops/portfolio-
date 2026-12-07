@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { AnimatePresence, motion } from 'framer-motion';
+import portraitPhoto from './assets/rahul-gn.jpg';
 import './styles.css';
 
 const specializations = ['Computer Science Engineering', 'Artificial Intelligence & Machine Learning', 'Data Science'];
@@ -95,7 +96,7 @@ function App() {
       <section id="about" className="content-section about-section shell">
         <motion.div {...reveal}><SectionHead label="01 / A LITTLE ABOUT ME" title={<>One curiosity.<br/><em>Many directions.</em></>} note="Learning how the pieces fit together — one question, one experiment, one small build at a time."/></motion.div>
         <div className="about-grid">
-          <motion.div className="portrait-card" {...reveal}><motion.div className="portrait-frame" initial={{ clipPath: 'inset(100% 0 0 0)' }} whileInView={{ clipPath: 'inset(0% 0 0 0)' }} viewport={{ once: true, amount: .35 }} transition={{ duration: 1.05, ease: [.76,0,.24,1] }} whileHover={{ scale: 1.018, transition: { duration: .45 } }}><motion.img src="./rahul-gn.jpg" alt="Rahul G N" initial={{ scale: 1.15, filter: 'grayscale(100%) blur(5px)' }} whileInView={{ scale: 1, filter: 'grayscale(18%) blur(0px)' }} whileHover={{ scale: 1.055, filter: 'grayscale(0%) blur(0px)' }} viewport={{ once: true }} transition={{ duration: 1.15, ease: [.22,.61,.36,1] }} /></motion.div><div className="portrait-caption"><span>RAHUL G N</span><span>STUDENT · BUILDER · LEARNER</span></div><div className="portrait-stamp">RGN<br/>01—</div></motion.div>
+          <motion.div className="portrait-card" {...reveal}><div className="portrait-frame"><motion.img src={portraitPhoto} alt="Rahul G N" loading="eager" fetchPriority="high" decoding="async" initial={{ scale: 1.1, filter: 'grayscale(70%) blur(2px)' }} animate={{ scale: 1, filter: 'grayscale(18%) blur(0px)' }} whileHover={{ scale: 1.055, filter: 'grayscale(0%) blur(0px)' }} transition={{ duration: 1.1, ease: [.22,.61,.36,1] }} /></div><div className="portrait-caption"><span>RAHUL G N</span><span>STUDENT · BUILDER · LEARNER</span></div><div className="portrait-stamp">RGN<br/>01—</div></motion.div>
           <motion.div className="about-copy" {...reveal}><p className="lead-copy">I’m at the beginning of my engineering journey, with a lot to learn and plenty I’m excited to explore.</p><p>My interests span app development, web development, artificial intelligence, data science, and emerging technology. I enjoy seeing how a thoughtful idea can grow into something people can use.</p><p>For now, I’m building strong foundations in computer science and staying curious about the tools and ideas shaping what comes next.</p><div className="about-facts"><div><small>STUDYING</small><strong>B.E. · CSE (Data Science)</strong></div><div><small>BASED IN</small><strong>Bengaluru, India</strong></div><div><small>ALWAYS EXPLORING</small><strong>Software · AI · Data</strong></div></div></motion.div>
         </div>
       </section>
