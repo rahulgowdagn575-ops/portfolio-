@@ -1,4 +1,4 @@
-##👋 Hi, I'm Rahul G.N!
+## 👋 Hi, I'm Rahul G.N!
 
 🎓 CSE (Data Science) Student | Aspiring Software Developer | AI Enthusiast
 
