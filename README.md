@@ -26,6 +26,12 @@ A responsive portfolio introducing Rahul G N, a first-year Computer Science and 
 - Exploring emerging technologies.
 - Participating in hackathons and collaborative projects.
 
+## 🌐 Connect With Me
+
+- Portfolio: rahulgn.cv
+- GitHub: 
+- LinkedIn: 
+
 ## Built with
 
 - HTML
