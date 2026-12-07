@@ -90,7 +90,6 @@ function App() {
           <motion.div className="art-wrap" initial={{ opacity: 0, scale: .94 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1.05, delay: .2 }}><div className="art-orbit"><span>R</span></div><BlueprintArt stage={specialIndex}/><div className="art-caption"><span>FIG. 0{specialIndex + 1}</span><span>{specializationShort[specialIndex]} / A FIELD OF POSSIBILITIES</span></div></motion.div>
         </div>
         <div className="hero-meta shell"><div><small>STUDENT</small><span>Rahul G N</span></div><div><small>DISCIPLINE</small><span>Computer Science and Engineering (Data Science)</span></div><div><small>INSTITUTE</small><span>BMS College of Engineering</span></div><div className="hero-coordinates"><span>SOFTWARE</span><span>AI · DATA</span></div></div>
-        <a href="#about" className="scroll-cue"><span className="scroll-cue-line"/> SCROLL TO EXPLORE</a>
       </section>
 
       <section id="about" className="content-section about-section shell">

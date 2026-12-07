@@ -61,6 +61,11 @@ body{background:#f0e6d4;color:#193d72}
 .result-line,.scroll-cue-line{background:#315f96}
 @media(max-width:640px){.education-results{margin-top:52px}}
 
+/* The rotating discipline changes only the soft background tint. Keep ink blue fixed for contrast. */
+.blueprint-page{--stage-bg:#f1e8d8;--theme-wash:rgba(222,207,179,.16);--gold:#315f96;--chip-ink:#21487c;background-color:var(--stage-bg);color:#193d72}
+.blueprint-page.theme-stage-1{--stage-bg:#e9eff7;--theme-wash:rgba(208,224,244,.2);--gold:#315f96;--chip-ink:#21487c}
+.blueprint-page.theme-stage-2{--stage-bg:#eaf1e8;--theme-wash:rgba(211,229,207,.2);--gold:#315f96;--chip-ink:#21487c}
+
 /* The three disciplines tint the blueprint and replace the diagram at its centre. */
 .blueprint-page{--gold:#e5cd8e;--chip-ink:#193c7c;--stage-bg:#102a62;--theme-wash:rgba(202,168,95,.035);background-color:var(--stage-bg);transition:background-color .9s ease,color .7s ease}
 .blueprint-page.theme-stage-1{--gold:#a9c8f1;--chip-ink:#173e79;--stage-bg:#102e68;--theme-wash:rgba(83,139,224,.13)}
@@ -68,5 +73,10 @@ body{background:#f0e6d4;color:#193d72}
 .hero-section::before{content:"";position:absolute;inset:0;background:var(--theme-wash);z-index:0;pointer-events:none;transition:background 1s ease}
 .hero-inner,.hero-meta,.scroll-cue{position:relative;z-index:1}
 .contact-actions .cream-button{flex-shrink:0}
+
+/* Final theme overrides keep text constant while only the background shifts between light tints. */
+.blueprint-page{--stage-bg:#f1e8d8;--theme-wash:rgba(222,207,179,.16);--gold:#315f96;--chip-ink:#21487c;background-color:var(--stage-bg);color:#193d72}
+.blueprint-page.theme-stage-1{--stage-bg:#e9eff7;--theme-wash:rgba(208,224,244,.2);--gold:#315f96;--chip-ink:#21487c}
+.blueprint-page.theme-stage-2{--stage-bg:#eaf1e8;--theme-wash:rgba(211,229,207,.2);--gold:#315f96;--chip-ink:#21487c}
 
 
