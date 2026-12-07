@@ -38,3 +38,7 @@ https://rahulgn.cv/
 - HTML
 - CSS
 - JavaScript
+
+⭐ Learning continuously. Building consistently. Innovating fearlessly.
+
+Thanks for stopping by!
