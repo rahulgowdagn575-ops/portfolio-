@@ -34,12 +34,13 @@
     <section class="shell interests-section" id="interests"><div class="section-head reveal"><div><div class="section-label">What I’m exploring</div><h2>Driven by curiosity.</h2></div><p class="section-note">A few areas I’m excited to learn more about as I grow into an engineer.</p></div><div class="interest-grid"><article class="interest-card reveal"><div class="icon">⌘</div><h3>App development</h3><p>Exploring how useful, intuitive apps come to life.</p></article><article class="interest-card reveal"><div class="icon">◫</div><h3>Web development</h3><p>Interested in building thoughtful experiences for the web.</p></article><article class="interest-card reveal"><div class="icon">✳</div><h3>AI & new technology</h3><p>Following emerging ideas and the possibilities they open up.</p></article></div></section>
     <section class="shell" id="connect"><div class="closing reveal"><div><h2>There’s so much more to build.</h2><p>Here’s to learning, trying new things, and seeing where curiosity leads.</p></div><a class="button" href="#top">Back to the top <span>↑</span></a></div></section>
   </main>
-  <footer class="shell footer"><span>© 2026 <b>Rahul G N</b></span><span>Made with curiosity <b>✳</b></span></footer>
+  <footer class="shell footer"><span>© 2026 <b>Rahul G N</b></span></footer>
   <script>
     const observer = new IntersectionObserver(entries => { entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); } }); }, { threshold: 0.12 });
     document.querySelectorAll('.reveal').forEach((el, i) => { el.style.transitionDelay = `${(i % 3) * 90}ms`; observer.observe(el); });
   </script>
 </body>
 </html>
+
 
 
