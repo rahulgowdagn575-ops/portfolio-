@@ -4,7 +4,7 @@ A responsive portfolio introducing Rahul G N, a first-year Computer Science and 
 
 **Live website:** [rahul-gn-portfolio-rahulgowdagn575-2720.vercel.app](https://rahul-gn-portfolio-rahulgowdagn575-2720.vercel.app/)
 
-##🧑‍💻 About Me
+## 🧑‍💻 About Me
 
 - 🎓 Engineering student with a passion for technology.
 - 💻 Exploring programming and software development.
