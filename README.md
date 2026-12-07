@@ -31,7 +31,7 @@ A responsive portfolio introducing Rahul G N, a first-year Computer Science and 
 - Portfolio: 
 rahulgn.cv
 - GitHub: https://github.com/rahulgowdagn575-ops
-- LinkedIn: 
+- LinkedIn:
 
 ## Built with
 
