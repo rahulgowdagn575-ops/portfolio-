@@ -1,6 +1,6 @@
 # Rahul G N — Portfolio
 
-A responsive React portfolio for Rahul G N, a Computer Science and Data Science student at BMS College of Engineering. The page has an animated transition across Computer Science Engineering, AI & Machine Learning, and Data Science, with education, results, interests, projects, and contact details.
+A responsive React portfolio for Rahul G N, a Computer Science and Engineering (Data Science) student at BMS College of Engineering. The page has an animated transition across Computer Science Engineering, AI & Machine Learning, and Data Science, with education, results, interests, projects, and contact details.
 
 ## Run locally
 
