@@ -15,9 +15,7 @@ A responsive portfolio introducing Rahul G N, a first-year Computer Science and 
 
 🛠️ Tech Stack
 
-- Programming: Python, C, C++
-- Tools: Git, GitHub, VS Code, AutoCAD
-- Interests: IoT, Artificial Intelligence, Software Development
+- Programming: Python, C, C++ ,Java
 
 🚀 What I'm Working On
 
