@@ -30,8 +30,10 @@ Programming Languages
 # 🤝 Connect With Me
 
 -LinkedIn:https://www.linkedin.com/in/rahul-g-n-a16621420?utm_source=share_via&utm_content=profile&utm_medium=member_android
+
 -GitHub:https://github.com/rahulgowdagn575-ops
--Portfolio:rahulgn.cv
+
+-Portfolio:https://rahulgn.cv/
 
 ---
 
